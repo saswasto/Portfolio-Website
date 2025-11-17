@@ -1,4 +1,4 @@
-Key Features
+Key Features :
 
 Fully responsive design for all screen sizes
 
@@ -33,7 +33,7 @@ My experience and achievements
 
 A visually appealing personal brand
 
- How to Run
+ How to Run:
 
 Clone the repository
 
